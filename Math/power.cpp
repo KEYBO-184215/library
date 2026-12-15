@@ -1,0 +1,43 @@
+#include <bits/stdc++.h>
+#include <atcoder/all>
+using namespace std;
+using namespace atcoder;
+
+using ll = int64_t;
+using ld = long double;
+using vi = vector<int>;
+using vc = vector<char>;
+using vs = vector<string>;
+using vb = vector<bool>;
+using vl = vector<ll>;
+using vvi = vector<vi>;
+using vvc = vector<vc>;
+using vvb = vector<vb>;
+using vvl = vector<vl>;
+using mint = modint998244353;
+using vm = vector<mint>;
+
+// power
+ll pw(ll b, ll e) {
+  if (e == 0) return 1;
+  ll bef;
+  if (e%2 == 0) bef = pw(b, e/2);
+  else bef = pw(b, e - 1);
+  if (e%2 == 0) return bef*bef;
+  else return bef*b;
+}
+
+// pow_mod
+ll pwmd(ll b, ll e, ll m) {
+  if (e == 0) return 1;
+  ll bef;
+  if (e%2 == 0) bef = pwmd(b, e/2, m)%m;
+  else bef = pwmd(b, e - 1, m)%m;
+  if (e%2 == 0) return bef*bef%m;
+  else return bef*b%m;
+}
+
+int main() {
+  
+  return 0;
+}
