@@ -17,11 +17,11 @@ using vvl = vector<vl>;
 using mint = modint998244353;
 using vm = vector<mint>;
 
-struct binom1 {
+struct Binom {
   ll mod;
   vl fac, inv, finv;
 
-  binom1(ll max_n, ll mod_) : mod(mod_), fac(max_n + 1, 1), inv(max_n + 1, 1), finv(max_n + 1, 1) {
+  Binom(ll max_n, ll mod_) : mod(mod_), fac(max_n + 1, 1), inv(max_n + 1, 1), finv(max_n + 1, 1) {
     for (ll i = 2; i <= max_n; i++) {
       fac[i] = fac[i - 1]*i%mod;
       inv[i] = mod - inv[mod%i]*(mod/i)%mod;
