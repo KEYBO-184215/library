@@ -22,7 +22,7 @@ struct edge {
   ll cap;
 };
 
-int N;
+int n;
 ll inf = 1e18;
 vector<vector<edge>> G;
 vi level,iter;
@@ -81,7 +81,7 @@ ll maxflow(int s, int t) {
 }
 
 vb divide(int s) {
-  vb past(2*N,false);
+  vb past(n,false);
   queue<int> bfs;
   past[s] = true;
   bfs.push(s);
@@ -99,9 +99,9 @@ vb divide(int s) {
 }
 
 int main() {
-  cin >> N;
-  G = vector<vector<edge>>(2*N);
-  level = vi(2*N),iter = vi(2*N);
+  cin >> n;
+  G = vector<vector<edge>>(n);
+  level = vi(n),iter = vi(n);
   
   return 0;
 }
