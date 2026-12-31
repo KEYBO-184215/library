@@ -18,7 +18,7 @@ using mint = modint998244353;
 using vm = vector<mint>;
 
 // 左側の頂点数がnl、右側の頂点数がnr、辺数がm
-vi matching(int nl, int nr, int m, vector<pii> &line) {
+vi matching(int nl, int nr, int m, vector<pair<int,int>> &line) {
 
   // 辺が使われたかを管理
   vb used(m,false);
@@ -136,7 +136,7 @@ void solve() {
   int N,nl = 200000,nr,m;
   cin >> N;
   nr = nl*2,m = N*2;
-  vector<pii> line;
+  vector<pair<int,int>> line;
   for (int i = 0; i < N; i++) {
     int r1,r2;
     cin >> r1 >> r2;
